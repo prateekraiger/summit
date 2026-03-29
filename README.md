@@ -1,6 +1,6 @@
 # SUMMIT - High-End Outdoor Gear Landing Page
 
-![SUMMIT Logo](/public/images/hero-main-new.png)
+![SUMMIT Logo](/images/hero-main-new.png)
 
 SUMMIT is a premium, tactical outdoor gear brand designed for the modern pioneer. This landing page showcases high-fidelity assets, immersive scroll animations, and a cohesive design system engineered with Next.js and Tailwind CSS.
 
